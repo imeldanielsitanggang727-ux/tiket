@@ -1237,7 +1237,7 @@
                     <div style="color:rgba(255,255,255,0.7);font-weight:700;margin-bottom:1rem;">Kontak</div>
                     <div class="d-flex flex-column gap-2">
                         <span><i class="bi bi-envelope me-2"></i>techie@tiketku.id</span>
-                        <span><i class="bi bi-telephone me-2"></i>+62 812-3456-7890</span>
+                        <span><i class="bi bi-telephone me-2"></i>+62 821-7179-0412</span>
                         <span><i class="bi bi-clock me-2"></i>Senin – Jumat, 09.00–17.00</span>
                     </div>
                 </div>
@@ -1245,7 +1245,7 @@
 
             <hr class="footer-divider">
             <div class="text-center" style="font-size:0.82rem;">
-                &copy; {{ date('Y') }} TiketKu. Dibuat dengan ❤️ di Indonesia.
+                &copy; {{ date('Y') }} TiketKu. Dibuat Oleh Tim Techie.
             </div>
         </div>
     </footer>

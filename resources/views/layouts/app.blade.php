@@ -842,11 +842,10 @@
 
     <!-- FOOTER -->
     <footer style="padding:16px 28px;border-top:1px solid #eef0f5;background:#fff;margin-top:auto;">
-        <div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
-            <p class="mb-0" style="font-size:0.8rem;color:#8898aa;font-weight:600;">
-                &copy; {{ date('Y') }} <strong style="color:#172b4d;">TixEvent</strong> — Sistem Manajemen Tiket Event
+        <div class="d-flex align-items-center justify-content-center flex-wrap gap-2 text-center">
+            <p class="mb-0" style="font-size:0.82rem;color:#8898aa;font-weight:600;">
+                &copy; {{ date('Y') }} <strong style="color:#172b4d;">TixEvent</strong> — Sistem Manajemen Tiket Event. Techie
             </p>
-            <p class="mb-0" style="font-size:0.8rem;color:#8898aa;">Built with <i class="bi bi-heart-fill" style="color:#f5365c;font-size:0.7rem;"></i> Laravel</p>
         </div>
     </footer>
 </div>
