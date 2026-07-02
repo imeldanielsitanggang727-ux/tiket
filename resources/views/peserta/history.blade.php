@@ -300,15 +300,7 @@
     </div>
 </div>
 
-{{-- Flash Messages --}}
-@if(session('success'))
-    <div class="alert alert-dismissible fade show rounded-4 border-0 mb-4 d-flex align-items-center gap-3"
-         style="background:#f0fdf4; border:1.5px solid #86efac !important; color:#166534;" role="alert">
-        <i class="bi bi-check-circle-fill fs-4" style="color:#16a34a;"></i>
-        <span>{{ session('success') }}</span>
-        <button type="button" class="btn-close ms-auto" data-bs-dismiss="alert"></button>
-    </div>
-@endif
+
 
 @if($orders->count() > 0)
 

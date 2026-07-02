@@ -42,12 +42,13 @@
         }
 
         /* ═══════════════════════════════════════
-           SIDEBAR
+           SIDEBAR (Sleek Dark Slate)
         ═══════════════════════════════════════ */
         .sidebar {
             width: var(--sidebar-width);
             height: 100vh;
-            background: var(--sidebar-bg);
+            background: #0f172a;
+            border-right: 1px solid #1e293b;
             position: fixed;
             top: 0;
             left: 0;
@@ -65,31 +66,32 @@
         .sidebar-brand {
             display: flex;
             align-items: center;
-            gap: 14px;
+            gap: 12px;
             padding: 24px 20px 20px;
             text-decoration: none;
-            border-bottom: 1px solid rgba(255,255,255,0.06);
+            border-bottom: 1px solid #1e293b;
         }
-        .sidebar-brand .brand-logo {
-            width: 42px; height: 42px;
-            background: linear-gradient(135deg, var(--primary), var(--primary-light));
-            border-radius: 12px;
-            display: flex; align-items: center; justify-content: center;
-            box-shadow: 0 4px 15px rgba(94,114,228,0.4);
-            flex-shrink: 0;
+        .sidebar-brand .brand-logo-icon {
+            font-size: 2rem;
+            color: #6366f1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
-        .sidebar-brand .brand-logo i { color: #fff; font-size: 1.2rem; }
         .sidebar-brand .brand-text { 
-            color: #fff;
-            font-size: 1.15rem; font-weight: 800;
+            color: #f8fafc;
+            font-size: 1.25rem; font-weight: 800;
             line-height: 1.1;
-            letter-spacing: -0.3px;
+            letter-spacing: -0.5px;
+        }
+        .sidebar-brand .brand-text span {
+            color: #6366f1;
         }
         .sidebar-brand .brand-text small {
             display: block;
-            font-size: 0.68rem;
-            font-weight: 500;
-            color: rgba(255,255,255,0.4);
+            font-size: 0.7rem;
+            font-weight: 600;
+            color: #94a3b8;
             letter-spacing: 0.5px;
             text-transform: uppercase;
             margin-top: 2px;
@@ -98,45 +100,45 @@
         /* User Card in Sidebar */
         .sidebar-user-card {
             margin: 16px 14px;
-            background: rgba(255,255,255,0.06);
-            border-radius: 14px;
-            padding: 14px;
+            background: #1e293b;
+            border-radius: 12px;
+            padding: 12px 14px;
             display: flex;
             align-items: center;
             gap: 12px;
-            border: 1px solid rgba(255,255,255,0.08);
+            border: 1px solid #334155;
         }
         .sidebar-avatar {
             width: 40px; height: 40px;
-            background: linear-gradient(135deg, var(--primary), #825ee4);
+            background: #312e81;
             border-radius: 10px;
             display: flex; align-items: center; justify-content: center;
-            font-size: 1.1rem; font-weight: 800; color: #fff;
+            font-size: 1.1rem; font-weight: 800; color: #818cf8;
             flex-shrink: 0;
         }
         .sidebar-user-info { overflow: hidden; }
         .sidebar-user-name {
             font-size: 0.85rem;
             font-weight: 700;
-            color: #fff;
+            color: #f8fafc;
             white-space: nowrap;
             overflow: hidden;
             text-overflow: ellipsis;
         }
         .sidebar-user-role {
-            font-size: 0.72rem;
-            color: rgba(255,255,255,0.45);
+            font-size: 0.75rem;
+            color: #94a3b8;
             font-weight: 500;
         }
 
         /* Nav sections */
         .sidebar-section-label {
             padding: 14px 20px 6px;
-            font-size: 0.65rem;
+            font-size: 0.7rem;
             font-weight: 700;
             text-transform: uppercase;
-            letter-spacing: 1.2px;
-            color: rgba(255,255,255,0.3);
+            letter-spacing: 1px;
+            color: #64748b;
         }
 
         /* Nav items */
@@ -149,57 +151,46 @@
             display: flex;
             align-items: center;
             gap: 12px;
-            padding: 11px 14px;
-            color: rgba(255,255,255,0.55);
+            padding: 10px 14px;
+            color: #94a3b8;
             text-decoration: none;
-            border-radius: 12px;
-            margin-bottom: 2px;
+            border-radius: 10px;
+            margin-bottom: 4px;
             transition: all 0.2s ease;
             font-weight: 600;
-            font-size: 0.88rem;
+            font-size: 0.9rem;
             position: relative;
         }
         .sidebar-link .nav-icon {
-            width: 34px; height: 34px;
-            border-radius: 9px;
+            width: 32px; height: 32px;
+            border-radius: 8px;
             display: flex; align-items: center; justify-content: center;
-            font-size: 1rem;
+            font-size: 1.1rem;
             flex-shrink: 0;
             transition: all 0.2s;
-            background: rgba(255,255,255,0.06);
+            color: #64748b;
         }
         .sidebar-link:hover {
-            color: #fff;
-            background: rgba(255,255,255,0.08);
+            color: #f8fafc;
+            background: #1e293b;
         }
         .sidebar-link:hover .nav-icon {
-            background: rgba(94,114,228,0.2);
-            color: var(--primary);
+            color: #f8fafc;
         }
         .sidebar-link.active {
-            color: #fff;
-            background: linear-gradient(135deg, rgba(94,114,228,0.3), rgba(130,94,228,0.15));
-            border: 1px solid rgba(94,114,228,0.2);
+            color: #ffffff;
+            background: #4f46e5;
         }
         .sidebar-link.active .nav-icon {
-            background: linear-gradient(135deg, var(--primary), var(--primary-light));
-            color: #fff;
-            box-shadow: 0 4px 12px rgba(94,114,228,0.4);
-        }
-        .sidebar-link.active::after {
-            content: '';
-            position: absolute;
-            right: 14px;
-            width: 6px; height: 6px;
-            border-radius: 50%;
-            background: var(--primary);
+            color: #ffffff;
+            background: transparent;
         }
 
         /* Sidebar footer */
         .sidebar-footer {
             margin-top: auto;
             padding: 12px;
-            border-top: 1px solid rgba(255,255,255,0.06);
+            border-top: 1px solid #1e293b;
         }
 
         /* ═══════════════════════════════════════
@@ -574,11 +565,11 @@
     <aside class="sidebar" id="sidebarMenu">
         <!-- Logo -->
         <a href="{{ Auth::user()->isPanitia() ? route('panitia.dashboard') : route('peserta.dashboard') }}" class="sidebar-brand">
-            <div class="brand-logo">
-                <i class="bi bi-ticket-perforated-fill"></i>
+            <div class="brand-logo-icon">
+                <i class="bi bi-ticket-detailed-fill"></i>
             </div>
             <div class="brand-text">
-                TixEvent
+                Tix<span>Event</span>
                 <small>Management System</small>
             </div>
         </a>

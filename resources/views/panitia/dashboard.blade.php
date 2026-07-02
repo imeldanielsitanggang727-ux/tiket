@@ -186,7 +186,7 @@
                         <div style="font-size:0.77rem;color:#8898aa;">{{ $order->user->email }}</div>
                     </td>
                     <td>
-                        <div style="font-weight:600;color:#172b4d;font-size:0.88rem;">{{ $order->event->nama_event }}</div>
+                        <div style="font-weight:600;color:#172b4d;font-size:0.88rem;">{{ $order->event->nama_event ?? 'Event Dihapus' }}</div>
                         <div style="font-size:0.77rem;color:#8898aa;">{{ $order->jumlah_tiket }} tiket</div>
                     </td>
                     <td>

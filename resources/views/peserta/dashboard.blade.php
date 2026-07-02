@@ -208,23 +208,7 @@
 
 @section('content')
 
-{{-- Flash Messages --}}
-@if(session('success'))
-    <div class="alert alert-dismissible fade show rounded-4 border-0 mb-3 d-flex align-items-center gap-3"
-         style="background:#f0fdf4; border:1.5px solid #86efac !important; color:#166534;" role="alert">
-        <i class="bi bi-check-circle-fill fs-5" style="color:#16a34a;"></i>
-        <span>{{ session('success') }}</span>
-        <button type="button" class="btn-close ms-auto" data-bs-dismiss="alert"></button>
-    </div>
-@endif
-@if(session('error'))
-    <div class="alert alert-dismissible fade show rounded-4 border-0 mb-3 d-flex align-items-center gap-3"
-         style="background:#fef2f2; border:1.5px solid #fecaca !important; color:#991b1b;" role="alert">
-        <i class="bi bi-exclamation-triangle-fill fs-5" style="color:#ef4444;"></i>
-        <span>{{ session('error') }}</span>
-        <button type="button" class="btn-close ms-auto" data-bs-dismiss="alert"></button>
-    </div>
-@endif
+
 
 {{-- Welcome Banner --}}
 <div class="welcome-banner">

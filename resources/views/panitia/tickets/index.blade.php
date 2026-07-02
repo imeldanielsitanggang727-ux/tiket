@@ -126,10 +126,10 @@
                     </td>
                     <td>
                         <div style="font-weight: 600; color: #334155; max-width: 150px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">
-                            {{ $order->event->nama_event }}
+                            {{ $order->event->nama_event ?? 'Event Telah Dihapus' }}
                         </div>
                         <div style="font-size: 0.8rem; color: #64748b;">
-                            <i class="bi bi-calendar3"></i> {{ $order->event->tanggal_event->format('d M Y') }}
+                            <i class="bi bi-calendar3"></i> {{ $order->event ? $order->event->tanggal_event->format('d M Y') : '-' }}
                         </div>
                     </td>
                     <td style="color: #334155; text-align: center; font-weight: 600;">{{ $order->jumlah_tiket }}</td>

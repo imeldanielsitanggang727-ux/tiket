@@ -32,11 +32,9 @@ class RegisterController extends Controller
             'role'     => 'peserta', // Selalu peserta saat register publik
         ]);
 
-        // Auto login setelah register berhasil
-        Auth::login($user);
-
+        // Arahkan ke halaman login (tidak auto login)
         return redirect()
-            ->route('peserta.dashboard')
-            ->with('success', "Selamat datang, {$user->name}! Akun peserta Anda berhasil dibuat.");
+            ->route('login')
+            ->with('success', "Pendaftaran berhasil, {$user->name}! Silakan login dengan akun yang baru saja dibuat.");
     }
 }
